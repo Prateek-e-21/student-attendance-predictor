@@ -1,0 +1,21 @@
+id,name,subject,held,attended
+S26BMTCSU00044,Prateek Sangwan,Python,11,10
+S26BMTCSU0002,Siddarth Meena,Python,11,8
+S26BMTCSU0003,Aadityaa Yadav,Python,11,8
+S26BMTCSU0005,Piyush,Python,11,6
+S26BMTCSU0018,Pushpendra Gurjar,Python,11,8
+S26BMTCSU0002,Siddarth Meena,Maths,11,10
+S26BMTCSU0003,Aadityaa Yadav,Maths,11,9
+S26BMTCSU00044,Prateek Sangwan,Maths,11,11
+S26BMTCSU0005,Piyush,Maths,11,8
+S26BMTCSU0018,Pushpendra Gurjar,Maths,11,8
+S26BMTCSU0002,Siddarth Meena,Physics,11,6
+S26BMTCSU0003,Aadityaa Yadav,Physics,11,5
+S26BMTCSU00044,Prateek Sangwan,Physics,11,9
+S26BMTCSU0005,Piyush,Physics,11,8
+S26BMTCSU0018,Pushpendra Gurjar,Digital Design,12,8
+S26BMTCSU0002,Siddarth Meena,Digital Design,11,9
+S26BMTCSU0003,Aadityaa Yadav,Digital Design,10,8
+S26BMTCSU00044,Prateek Sangwan,Digital Design,11,9
+S26BMTCSU0005,Piyush,Digital Design,11,7
+S26BMTCSU0018,Pushpendra Gurjar,Physics,11,9
