@@ -1,4 +1,4 @@
-# student-attendance-predictor
+# Student-Attendance-Predictor
 Subject-wise Student Attendance &amp; Shortage Predictor in Python with Admin/Student login, CSV storage, consecutive-class prediction (75% rule), and ranked shortage reports.
 
 # Note:
